@@ -1,7 +1,10 @@
 {{ define "main" }}
 <h1 class="page-title">{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}</h1>
+{{ if .IsHome }}<p class="meta">{{ site.Params.description }}</p>{{ end }}
 <ul class="post-list">
-  {{ range .Pages }}
+  {{ $pages := .Pages }}
+  {{ if .IsHome }}{{ $pages = site.RegularPages }}{{ end }}
+  {{ range $pages }}
   <li>
     <a href="{{ .RelPermalink }}">{{ .Title }}</a>
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
