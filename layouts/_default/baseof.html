@@ -9,10 +9,10 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="site-title" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+    <a class="site-title" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
     <nav>
-      <a href="{{ "/posts/" | relURL }}">文章</a>
-      <a href="{{ "/tags/" | relURL }}">标签</a>
+      {{ with site.GetPage "/posts" }}<a href="{{ .RelPermalink }}">文章</a>{{ end }}
+      {{ with site.GetPage "/tags" }}<a href="{{ .RelPermalink }}">标签</a>{{ end }}
     </nav>
   </header>
   <main>
