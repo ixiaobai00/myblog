@@ -1,0 +1,19 @@
+baseURL = "https://ixiaobai00.github.io/myblog/"
+languageCode = "zh-cn"
+title = "我的博客"
+hasCJKLanguage = true
+enableEmoji = true
+
+[params]
+  author = "ixiaobai00"
+  description = "一个小博客 ✿"
+
+[taxonomies]
+  tag = "tags"
+
+[markup.highlight]
+  noClasses = false
+  style = "monokai"
+
+[build]
+  buildDrafts = false

@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article class="post">
+  <h1>{{ .Title }}</h1>
+  <p class="meta">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+    {{ with .Params.author }}· {{ . }}{{ end }}
+    {{ range .Params.tags }}<a class="tag" href="{{ "/tags/" | relURL }}{{ . | urlize }}/">#{{ . }}</a>{{ end }}
+  </p>
+  <div class="content">
+    {{ .Content }}
+  </div>
+</article>
+{{ end }}
