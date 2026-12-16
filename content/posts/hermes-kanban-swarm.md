@@ -1,6 +1,6 @@
 ---
 title: "Hermes Agent 的 kanban swarm：一条命令拉起多智能体任务图"
-date: 2026-12-16T21:30:00+08:00
+date: 2026-12-16T21:00:00+08:00
 tags: ["hermes-agent", "kanban", "multi-agent"]
 author: "ixiaobai00"
 ---
